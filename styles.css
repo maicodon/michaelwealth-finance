@@ -1611,7 +1611,7 @@ h1 em,h2 em {
     }
     .calc-fields input {
         padding: 10px 7px;
-        font-size: 11px;
+        font-size: 12px;
     }
     .newsletter-section {
         padding: 75px 0;
@@ -1643,14 +1643,14 @@ h1 em,h2 em {
     }
     .newsletter-form button {
         padding: 0 12px;
-        font-size: 9px;
+        font-size: 12px;
     }
     .closing {
         padding-bottom: 80px;
     }
     .closing p {
         font-size: 22px;
-    }
+    } 
     .footer-main {
         flex-direction: column;
         gap: 35px;
@@ -1730,7 +1730,7 @@ h1 em,h2 em {
     }
 
     .hero-proof {
-        font-size: 11px;
+        font-size: 12px;
     }
 
     .principle small,
